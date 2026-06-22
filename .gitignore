@@ -1,0 +1,16 @@
+# --- Generated artifacts (recreated by running the notebook) ---
+*.pkl
+*.csv
+
+# --- Python / Jupyter ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# --- OS / editor junk ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
